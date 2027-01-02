@@ -2,17 +2,23 @@
 
 ### Hi, I'm Esther Aka 👋
 
-**Network Security Engineer** | Firewalls, PAM, Endpoint & Network Defense  
-Certified: **Sophos (Firewall & Endpoint Architect)** • **Fortinet (NSE 1–3)** • **ISC2 (CC)** • **Cisco**
+Network Security Engineer** | Firewalls, PAM, Endpoint & Network Defense  
+Certified: Sophos (Firewall & Endpoint Architect) • Fortinet (NSE 1–3)• ISC2 (CC) • Cisco
 
 I design and deploy enterprise network security architectures, endpoint/email protection, Microsoft Entra ID controls, and Privileged Access Management (PAM) workflows. Alongside my engineering role in Nigeria, I build virtualized SOC/PAM labs and mentor aspiring engineers transitioning into cybersecurity from non-computing backgrounds.
 
 #### 🔧 Core Security & Infrastructure Stack
-- **Network & Perimeter Defense:** Next-Gen Firewalls (Sophos, FortiGate), VPNs, IPS, VLAN/DMZ Segmentation
-- **Identity & Privileged Access:** Microsoft Entra ID, Active Directory, ManageEngine PAM360, FortiPAM
-- **Detection & Vulnerability Assessment:** Wazuh SIEM, Sophos EDR, Wireshark, Nessus, NetFlow Analyzer
-- **Application & Scripting Foundations:** JavaScript, React, HTML/CSS
+- Network & Perimeter Defense: Next-Gen Firewalls (Sophos, FortiGate), VPNs, IPS, VLAN/DMZ Segmentation
+- Identity & Privileged Access: Microsoft Entra ID, Active Directory, ManageEngine PAM360, FortiPAM
+- Detection & Vulnerability Assessment: Wazuh SIEM, Sophos EDR, Wireshark, Nessus, NetFlow Analyzer
+- Application & Scripting Foundations: JavaScript, React, HTML/CSS
 
+#### Certifications & Hands-On Training
+- ISC2: Certified in Cybersecurity (CC)
+- Sophos: Certified Firewall Architect & Certified Endpoint Architect
+- Fortinet: Network Security Expert (NSE 1, NSE 2 & NSE 3)
+- Cisco Networking Academy: Exploring Networking with Cisco Packet Tracer, Getting Started with Cisco Packet Tracer & Exploring IoT
+- Forage Virtual Job Simulations: Tata (Cybersecurity Analyst) & AIG (Shields Up: Cybersecurity)
 
 
 
